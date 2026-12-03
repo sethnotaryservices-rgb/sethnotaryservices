@@ -1,22 +1,4 @@
 (function () {
-  // Warm Christmas / December theme — keep class + snow; banner is in HTML
-  document.body.classList.add('theme-december');
-  if (!document.querySelector('.december-snow')) {
-    var snow = document.createElement('div');
-    snow.className = 'december-snow';
-    snow.setAttribute('aria-hidden', 'true');
-    var flakes = '';
-    for (var i = 0; i < 28; i++) {
-      var left = (i * 3.7 + (i % 5) * 2.1) % 100;
-      var delay = ((i * 0.37) % 8).toFixed(2);
-      var dur = (9 + (i % 7) * 1.3).toFixed(1);
-      flakes += '<span style="left:' + left + '%;animation-delay:' + delay + 's;animation-duration:' + dur + 's"></span>';
-    }
-    snow.innerHTML = flakes;
-    document.body.appendChild(snow);
-  }
-})();
-(function () {
   // Header contrast: original cream over blue, navy over cream
   var header = document.querySelector('.header');
   var sections = document.querySelectorAll('[data-bg]');
