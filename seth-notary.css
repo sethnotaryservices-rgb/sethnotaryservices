@@ -111,8 +111,15 @@ a{color:inherit;text-decoration:none;}
 .certs-bar-pill{display:inline-block;padding:0.5rem 1rem;background:var(--navy);color:var(--gold);border-radius:8px;font-size:0.75rem;font-weight:600;}
 .certs-award{margin:1.75rem auto 0;width:min(280px,100%);}
 .certs-award img{display:block;width:100%;height:auto;border-radius:10px;border:2px solid var(--gold);box-shadow:var(--shadow);}
-.award-reviews-note{margin:0 0 1.5rem;max-width:760px;color:var(--text-muted);font-size:1.05rem;}
-#about,#services,#service-areas,#reviews,#contact,#award,#faq,#how-it-works,#photocopier,#why-us,#areas,#start,#visits,#attorneys,#who-calls,#how-apostille-works,#apostille-services{scroll-margin-top:6rem;}
+.award-reviews-note{margin:0;max-width:760px;color:var(--text-muted);font-size:1.05rem;}
+.reviews-summary{display:flex;flex-direction:column;gap:0.85rem;margin:0 0 0.5rem;padding:1.15rem 1.35rem;background:linear-gradient(180deg,rgba(212,175,55,0.08) 0%,var(--white) 100%);border:2px solid var(--gold);border-radius:12px;box-shadow:var(--shadow);}
+.reviews-summary-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem 1.5rem;}
+.reviews-summary-score{display:flex;align-items:center;gap:0.55rem;flex-wrap:wrap;}
+.reviews-summary-rating{font-family:var(--font-serif);font-size:2rem;font-weight:700;color:var(--navy);line-height:1;}
+.reviews-summary-source{font-size:0.95rem;font-weight:600;color:var(--text-muted);}
+.reviews-google-btn{white-space:nowrap;}
+.reviews-cta-wrap{display:flex;justify-content:center;margin-top:2rem;}
+#about,#services,#service-areas,#reviews,#contact,#award,#awards,#faq,#how-it-works,#photocopier,#why-us,#areas,#start,#visits,#attorneys,#who-calls,#how-apostille-works,#apostille-services{scroll-margin-top:6rem;}
 .icon-badge{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:var(--navy);color:var(--gold);flex-shrink:0;}
 .icon-badge svg{width:22px;height:22px;display:block;}
 .step-top{display:flex;align-items:center;justify-content:space-between;gap:0.75rem;margin-bottom:0.75rem;}
@@ -131,6 +138,10 @@ a{color:inherit;text-decoration:none;}
 .page-subnav a:hover{background:var(--gold);color:var(--navy-dark);}
 .reviews-section{padding:4rem 1.5rem;}
 .reviews-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.5rem;margin-top:1.5rem;}
+@media (max-width:640px){
+  .reviews-summary-top{flex-direction:column;align-items:flex-start;}
+  .reviews-google-btn{width:100%;}
+}
 .review-card{background:#fff;border-radius:8px;padding:1.25rem 1.5rem;box-shadow:0 1px 3px rgba(0,0,0,0.12),0 1px 2px rgba(0,0,0,0.08);border:1px solid #e0e0e0;transition:box-shadow 0.2s;}
 .review-card:hover{box-shadow:0 4px 12px rgba(0,0,0,0.15);}
 .review-card-header{display:flex;align-items:center;gap:0.6rem;margin-bottom:0.75rem;}
